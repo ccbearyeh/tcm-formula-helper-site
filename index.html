@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Privacy Policy — TCM Formula Helper</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+  h1 { color: #1a3a5c; border-bottom: 2px solid #4a90d9; padding-bottom: 8px; }
+  h2 { color: #1f4d7a; margin-top: 28px; }
+  code { background: #f3f6fa; padding: 2px 6px; border-radius: 3px; font-size: 0.92em; }
+  .meta { color: #6b7e93; font-size: 0.9em; }
+  hr { border: none; border-top: 1px solid #e3ebf3; margin: 32px 0; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — TCM Formula Helper</h1>
+<p class="meta">Last updated: 2026-05-10</p>
+
+<p>TCM Formula Helper ("the extension") is a Chrome browser extension that helps users search and insert Traditional Chinese Medicine formulas. This policy explains what data the extension handles.</p>
+
+<h2>1. What we collect</h2>
+<p><strong>Nothing.</strong> The extension does not collect, transmit, or share any personal information, browsing history, or usage analytics with the developer or any third party.</p>
+
+<h2>2. Data stored locally on your device</h2>
+<p>The extension uses Chrome's local storage (<code>chrome.storage.local</code>) to save:</p>
+<ul>
+  <li>Your formula library (built-in formulas plus any you add or edit)</li>
+  <li>UI preferences (filter settings, default toggles)</li>
+  <li>Optional Google Sheet URL for formula sync (if you choose to use it)</li>
+</ul>
+<p>This data never leaves your device unless you explicitly export it.</p>
+
+<h2>3. Optional Google Sheets sync</h2>
+<p>If you provide a Google Sheets URL in Settings, the extension will fetch the published CSV directly from Google. The request goes from your browser to Google's servers; the developer does not see, log, or proxy this traffic.</p>
+
+<h2>4. Permissions</h2>
+<ul>
+  <li><strong>storage</strong> — save your formulas and preferences locally.</li>
+  <li><strong>activeTab</strong> &amp; <strong>scripting</strong> — insert formula text into the page you are currently viewing, only when you click "Insert".</li>
+  <li><strong>clipboardWrite</strong> — copy formulas to clipboard when you use the copy action.</li>
+  <li><strong>host permissions (&lt;all_urls&gt;)</strong> — required so insertion works on any page (EMRs, Google Docs, hospital systems, etc.). The extension does not read or transmit page content.</li>
+</ul>
+
+<h2>5. Third parties</h2>
+<p>The extension does not use analytics, tracking, advertising, or any third-party SDKs. It makes no network requests except the optional Google Sheets fetch you initiate yourself.</p>
+
+<h2>6. Children's privacy</h2>
+<p>The extension is intended for healthcare practitioners, students, and researchers. It does not knowingly collect any data, including from children.</p>
+
+<h2>7. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted at the same URL with a new "Last updated" date.</p>
+
+<h2>8. Contact</h2>
+<p>Questions or concerns: <a href="mailto:shawn.yeh@orientalwow.com">shawn.yeh@orientalwow.com</a></p>
+
+<hr>
+<p class="meta">TCM Formula Helper is a free, open tool. No account, no tracking, no ads.</p>
+
+</body>
+</html>
